@@ -1,0 +1,10 @@
+# Build results
+bin/
+obj/
+
+# IDE and user-specific files
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
